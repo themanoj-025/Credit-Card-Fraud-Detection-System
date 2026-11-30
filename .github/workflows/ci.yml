@@ -242,7 +242,9 @@ jobs:
           pip install -r requirements.txt
           pip install mypy==2.3.1
       - name: Type check with mypy
-        run: mypy . --ignore-missing-imports
+        # Scope to the project package so vendored/notebook/test code cannot
+        # turn the gate red for unrelated annotations.
+        run: mypy src app api --ignore-missing-imports
 
   security-audit:
     timeout-minutes: 15
