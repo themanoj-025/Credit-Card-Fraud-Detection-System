@@ -21,7 +21,7 @@ class ApiKeyRepository(BaseRepository[ApiKeyModel]):
     async def get_by_key_hash(self, key_hash: str) -> ApiKeyModel | None:
         """Get an API key by its hash."""
         result = await self.session.execute(
-            select(ApiKeyModel).where(ApiKeyModel.key_hash == key_hash)
+            select(ApiKeyModel).where(ApiKeyModel.key_hash == key_hash)  # type: ignore[arg-type]
         )
         return result.scalar_one_or_none()
 

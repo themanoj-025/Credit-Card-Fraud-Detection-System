@@ -43,9 +43,9 @@ class DriftEventRepository(BaseRepository[DriftEventModel]):
         alert_type: str | None = None,
     ) -> list[DriftEventModel]:
         """Get recent drift events, optionally filtered by type."""
-        stmt = select(DriftEventModel).order_by(DriftEventModel.created_at.desc())
+        stmt = select(DriftEventModel).order_by(DriftEventModel.created_at.desc())  # type: ignore[attr-defined]
         if alert_type:
-            stmt = stmt.where(DriftEventModel.alert_type == alert_type)
+            stmt = stmt.where(DriftEventModel.alert_type == alert_type)  # type: ignore[arg-type]
         stmt = stmt.limit(limit)
         result = await self.session.execute(stmt)
         return list(result.scalars().all())
@@ -62,10 +62,10 @@ class DriftEventRepository(BaseRepository[DriftEventModel]):
         stmt = (
             select(DriftEventModel)
             .where(cast(Any, DriftEventModel).created_at >= since)
-            .order_by(DriftEventModel.created_at.desc())
+            .order_by(DriftEventModel.created_at.desc())  # type: ignore[attr-defined]
         )
         if feature_name:
-            stmt = stmt.where(DriftEventModel.feature_name == feature_name)
+            stmt = stmt.where(DriftEventModel.feature_name == feature_name)  # type: ignore[arg-type]
         result = await self.session.execute(stmt)
         return list(result.scalars().all())
 

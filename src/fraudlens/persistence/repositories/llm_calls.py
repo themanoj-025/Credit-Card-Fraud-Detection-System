@@ -48,7 +48,7 @@ class LlmCallRepository(BaseRepository[LlmCallModel]):
         """Get recent LLM calls ordered by time (newest first)."""
         stmt = (
             select(LlmCallModel)
-            .order_by(LlmCallModel.created_at.desc())
+            .order_by(LlmCallModel.created_at.desc())  # type: ignore[attr-defined]
             .offset(offset)
             .limit(limit)
         )
@@ -64,7 +64,7 @@ class LlmCallRepository(BaseRepository[LlmCallModel]):
         stmt = (
             select(LlmCallModel)
             .where(cast(Any, LlmCallModel).created_at >= since)
-            .order_by(LlmCallModel.created_at.desc())
+            .order_by(LlmCallModel.created_at.desc())  # type: ignore[attr-defined]
         )
         result = await self.session.execute(stmt)
         return list(result.scalars().all())

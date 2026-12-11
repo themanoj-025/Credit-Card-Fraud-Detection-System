@@ -45,9 +45,9 @@ class FeedbackRepository(BaseRepository[FeedbackModel]):
         confirmed_only: bool = False,
     ) -> list[FeedbackModel]:
         """Get recent feedback entries."""
-        stmt = select(FeedbackModel).order_by(FeedbackModel.created_at.desc())
+        stmt = select(FeedbackModel).order_by(FeedbackModel.created_at.desc())  # type: ignore[attr-defined]
         if confirmed_only:
-            stmt = stmt.where(FeedbackModel.confirmed_fraud.is_(True))
+            stmt = stmt.where(FeedbackModel.confirmed_fraud.is_(True))  # type: ignore[attr-defined]
         stmt = stmt.limit(limit)
         result = await self.session.execute(stmt)
         return list(result.scalars().all())

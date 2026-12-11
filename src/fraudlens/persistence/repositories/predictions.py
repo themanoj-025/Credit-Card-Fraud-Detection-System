@@ -52,9 +52,9 @@ class PredictionRepository(BaseRepository[PredictionModel]):
         decision: str | None = None,
     ) -> list[PredictionModel]:
         """Get recent predictions, optionally filtered by decision."""
-        stmt = select(PredictionModel).order_by(PredictionModel.created_at.desc())
+        stmt = select(PredictionModel).order_by(PredictionModel.created_at.desc())  # type: ignore[attr-defined]
         if decision:
-            stmt = stmt.where(PredictionModel.decision == decision)
+            stmt = stmt.where(PredictionModel.decision == decision)  # type: ignore[arg-type]
         stmt = stmt.limit(limit)
         result = await self.session.execute(stmt)
         return list(result.scalars().all())

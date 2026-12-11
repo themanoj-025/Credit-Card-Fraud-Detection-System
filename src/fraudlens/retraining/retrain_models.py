@@ -243,6 +243,9 @@ class RetrainingTrigger:
         }
 
     def run_pipeline(self) -> bool:
+        if not self.pipeline_script:
+            logger.error("Pipeline script not configured")
+            return False
         pipeline = Path(self.pipeline_script)
         if not pipeline.exists():
             logger.error("Pipeline script not found: %s", pipeline)
@@ -286,6 +289,9 @@ class RetrainingTrigger:
             return None
 
         try:
+            if not self.mlflow_tracking_uri or not self.mlflow_experiment:
+                logger.warning("MLflow tracking URI or experiment not configured")
+                return None
             mlflow.set_tracking_uri(self.mlflow_tracking_uri)
             mlflow.set_experiment(self.mlflow_experiment)
 

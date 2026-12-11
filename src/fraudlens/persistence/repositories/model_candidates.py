@@ -58,10 +58,10 @@ class ModelCandidateRepository(BaseRepository[ModelCandidateModel]):
     ) -> list[ModelCandidateModel]:
         """Get model candidates, optionally filtered by status."""
         stmt = select(ModelCandidateModel).order_by(
-            ModelCandidateModel.created_at.desc()
+            ModelCandidateModel.created_at.desc()  # type: ignore[attr-defined]
         )
         if status:
-            stmt = stmt.where(ModelCandidateModel.status == status)
+            stmt = stmt.where(ModelCandidateModel.status == status)  # type: ignore[arg-type]
         stmt = stmt.offset(offset).limit(limit)
         result = await self.session.execute(stmt)
         return list(result.scalars().all())
@@ -70,7 +70,7 @@ class ModelCandidateRepository(BaseRepository[ModelCandidateModel]):
         """Get a candidate by its version string."""
         result = await self.session.execute(
             select(ModelCandidateModel).where(
-                ModelCandidateModel.model_version == model_version
+                ModelCandidateModel.model_version == model_version  # type: ignore[arg-type]
             )
         )
         return result.scalar_one_or_none()
@@ -119,7 +119,7 @@ class ModelCandidateRepository(BaseRepository[ModelCandidateModel]):
         status_counts: dict[str, int] = {}
         for status_val in ("candidate", "promoted", "rejected"):
             stmt_status = select(func.count(ModelCandidateModel.id)).where(
-                ModelCandidateModel.status == status_val
+                ModelCandidateModel.status == status_val  # type: ignore[arg-type]
             )
             result_status = await self.session.execute(stmt_status)
             status_counts[status_val] = result_status.scalar() or 0
@@ -133,8 +133,8 @@ class ModelCandidateRepository(BaseRepository[ModelCandidateModel]):
         """Get the most recently promoted candidate (current production model)."""
         stmt = (
             select(ModelCandidateModel)
-            .where(ModelCandidateModel.status == "promoted")
-            .order_by(ModelCandidateModel.promoted_at.desc())
+            .where(ModelCandidateModel.status == "promoted")  # type: ignore[arg-type]
+            .order_by(ModelCandidateModel.promoted_at.desc())  # type: ignore[attr-defined]
             .limit(1)
         )
         result = await self.session.execute(stmt)
