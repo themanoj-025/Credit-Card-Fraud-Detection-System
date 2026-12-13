@@ -67,7 +67,6 @@ class FraudTrainer:
                 "random_state": RANDOM_STATE,
                 "class_weight": "balanced",
                 "solver": "lbfgs",
-                "n_jobs": -1,
             },
             "uses_class_weight": True,
         },
