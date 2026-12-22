@@ -90,7 +90,7 @@ jobs:
         uses: grafana/setup-k6-action@c47136d33d365efbeb9ae7266908b5dcf98cdece # v1
 
       - name: Run k6 load test
-        uses: grafana/run-k6-action@e42877619fdea2821963ec941e4bf673a5c4ce39 # v1
+        uses: grafana/run-k6-action@04296bda1adfb878627645ab8e002ba254fabcec # v1
         with:
           path: load-test.js
           flags: --quiet --summary-export=k6-results/summary.json
