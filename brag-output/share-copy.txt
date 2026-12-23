@@ -1,0 +1,3 @@
+FraudLens: A production-grade credit card fraud detection and explainability system. It integrates supervised gradient-boosted ensembles (XGBoost, LightGBM, Rand
+
+https://github.com/themanoj-025/Credit Card Fraud Detection
