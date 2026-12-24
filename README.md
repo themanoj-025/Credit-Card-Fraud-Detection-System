@@ -1,6 +1,13 @@
 # FraudLens
 
 <p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="FraudLens launch video preview" width="100%" />
+  </a>
+</p>
+
+
+<p align="center">
   <img src="https://img.shields.io/badge/FraudLens-Fraud%20Detection-red?style=for-the-badge" alt="FraudLens banner: Production-Grade Credit Card Fraud Detection">
 </p>
 
