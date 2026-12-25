@@ -23,9 +23,6 @@
 > A production-grade credit card fraud detection and explainability system. It integrates supervised gradient-boosted ensembles (XGBoost, LightGBM, Random Forest), per-transaction SHAP feature attributions, plain-English LLM case narratives, RAG-based precedent case retrieval, and live Streamlit monitoring across 457 automated tests.
 
 **Status:** Prototype portfolio project. Built to demonstrate anti-leakage data pipelines, cost-sensitive threshold optimization, TreeSHAP explainability, and real-time model serving.
-
-<!-- TODO[L2-01]: Add a screenshot of the Streamlit live monitor and SHAP breakdown to docs/assets/dashboard.png (owner: Maintainer) -->
-
 <p align="center">
   <a href="#what-it-does">What It Does</a> •
   <a href="#quick-facts">Quick Facts</a> •
