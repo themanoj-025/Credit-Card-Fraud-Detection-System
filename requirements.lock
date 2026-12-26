@@ -498,7 +498,7 @@ pyyaml==6.0.4
     #   pre-commit
 pyzmq==27.3.0
     # via locust
-redis==8.2.0
+redis==8.2.1
     # via -r requirements.txt
 referencing==0.37.0
     # via
