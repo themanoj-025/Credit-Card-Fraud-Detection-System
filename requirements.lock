@@ -105,7 +105,7 @@ execnet==2.1.2
     # via pytest-xdist
 faiss-cpu==1.16.0
     # via -r requirements.txt
-fastapi==0.168.1
+fastapi==0.168.5
     # via
     #   -r requirements.txt
     #   mlflow-skinny
