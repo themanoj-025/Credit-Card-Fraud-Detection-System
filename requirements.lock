@@ -583,6 +583,7 @@ threadpoolctl==3.8.0
     # via
     #   imbalanced-learn
     #   scikit-learn
+    #   umap-learn
 tqdm==4.70.2
     # via
     #   -r requirements.txt
@@ -628,7 +629,7 @@ typing-inspection==0.4.5
     #   pydantic-settings
 tzdata==2026.6
     # via python-dateutil
-umap-learn==0.6.0
+umap-learn==0.6.1
     # via -r requirements.txt
 urllib3==2.8.0
     # via
