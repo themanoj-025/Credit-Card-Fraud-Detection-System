@@ -103,9 +103,9 @@ docstring-parser==0.18.0
     # via anthropic
 execnet==2.1.2
     # via pytest-xdist
-faiss-cpu==1.16.0
+faiss-cpu==1.16.1
     # via -r requirements.txt
-fastapi==0.168.1
+fastapi==0.168.5
     # via
     #   -r requirements.txt
     #   mlflow-skinny
@@ -295,7 +295,7 @@ numpy==2.5.5
     #   streamlit
     #   umap-learn
     #   xgboost
-opentelemetry-api==1.46.1
+opentelemetry-api==1.46.2
     # via
     #   -r requirements.txt
     #   anthropic
@@ -310,38 +310,38 @@ opentelemetry-api==1.46.1
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-http-transport==0.67b1
+opentelemetry-exporter-http-transport==0.67b2
     # via opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp==1.46.1
+opentelemetry-exporter-otlp==1.46.2
     # via -r requirements.txt
-opentelemetry-exporter-otlp-common==0.67b1
+opentelemetry-exporter-otlp-common==0.67b2
     # via
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-proto-common==1.46.1
+opentelemetry-exporter-otlp-proto-common==1.46.2
     # via
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-proto-grpc==1.46.1
+opentelemetry-exporter-otlp-proto-grpc==1.46.2
     # via opentelemetry-exporter-otlp
-opentelemetry-exporter-otlp-proto-http==1.46.1
+opentelemetry-exporter-otlp-proto-http==1.46.2
     # via opentelemetry-exporter-otlp
-opentelemetry-instrumentation==0.67b1
+opentelemetry-instrumentation==0.67b2
     # via
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
-opentelemetry-instrumentation-asgi==0.67b1
+opentelemetry-instrumentation-asgi==0.67b2
     # via opentelemetry-instrumentation-fastapi
-opentelemetry-instrumentation-fastapi==0.67b1
+opentelemetry-instrumentation-fastapi==0.67b2
     # via -r requirements.txt
-opentelemetry-proto==1.46.1
+opentelemetry-proto==1.46.2
     # via
     #   mlflow-skinny
     #   mlflow-tracing
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-sdk==1.46.1
+opentelemetry-sdk==1.46.2
     # via
     #   -r requirements.txt
     #   mlflow-skinny
@@ -349,13 +349,13 @@ opentelemetry-sdk==1.46.1
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-semantic-conventions==0.67b1
+opentelemetry-semantic-conventions==0.67b2
     # via
     #   opentelemetry-instrumentation
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-sdk
-opentelemetry-util-http==0.67b1
+opentelemetry-util-http==0.67b2
     # via
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
@@ -498,7 +498,7 @@ pyyaml==6.0.4
     #   pre-commit
 pyzmq==27.3.0
     # via locust
-redis==8.2.0
+redis==8.2.1
     # via -r requirements.txt
 referencing==0.37.0
     # via
@@ -587,7 +587,7 @@ threadpoolctl==3.8.0
     # via
     #   imbalanced-learn
     #   scikit-learn
-tqdm==4.70.1
+tqdm==4.70.2
     # via
     #   -r requirements.txt
     #   optuna

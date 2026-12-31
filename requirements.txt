@@ -16,7 +16,7 @@ shap>=0.54.1,<1.0.0
 
 # ─── LLM Features ──────────────────────────────────────────────
 anthropic>=2.20.0,<3.0.0       # LLM case narrator + analyst copilot
-faiss-cpu>=1.16.0,<2.0.0        # RAG similar-case retrieval
+faiss-cpu>=1.16.1,<2.0.0        # RAG similar-case retrieval
 
 # ─── Database & Persistence ───────────────────────────────────
 sqlalchemy[asyncio]>=2.1.10,<3.0.0
@@ -35,8 +35,8 @@ umap-learn>=0.6.0,<1.0.0
 scipy>=1.15.3,<2.0.0
 
 # ─── API ───────────────────────────────────────────────────────
-fastapi>=0.168.0,<1.0.0  # floor 0.116: instrumentator 8.x routing fix requires it
-uvicorn>=0.56.0,<1.0.0
+fastapi>=0.168.5,<1.0.0  # floor 0.116: instrumentator 8.x routing fix requires it
+uvicorn>=0.58.0,<1.0.0
 pydantic>=2.14.4
 pydantic-settings>=2.16.4,<3.0.0
 httpx>=0.29.0,<1.0.0
@@ -67,7 +67,7 @@ pytest-xdist>=3.3.0,<4.0.0         # Parallel test execution
 pytest-asyncio>=1.5.0,<2.0.0       # Async test support
 
 # ─── Performance ──────────────────────────────────────────
-redis>=8.2.0,<9.0.0               # Production caching + rate limiting
+redis>=8.2.1,<9.0.0               # Production caching + rate limiting
 httpx>=0.29.0,<1.0.0               # HTTP client with connection pooling
 
 
@@ -77,9 +77,9 @@ optuna>=5.1.0,<6.0.0
 # ─── Observability ───────────────────────────────────────
 structlog>=23.0.0,<24.0.0             # Structured JSON logging
 prometheus-fastapi-instrumentator>=8.1.1,<9.0  # Prometheus metrics; 8.1+ required for fastapi>=0.116 router handling
-opentelemetry-api>=1.46.1,<2.0.0       # OpenTelemetry API
+opentelemetry-api>=1.46.2,<2.0.0       # OpenTelemetry API
 opentelemetry-sdk>=1.46.1,<2.0.0       # OpenTelemetry SDK
-opentelemetry-exporter-otlp>=1.46.1,<2.0.0  # OTLP exporter (Jaeger)
+opentelemetry-exporter-otlp>=1.46.2,<2.0.0  # OTLP exporter (Jaeger)
 opentelemetry-instrumentation-fastapi>=0.67b1,<1.0.0  # FastAPI auto-instrumentation
 
 # ─── Code Quality ──────────────────────────────────────────────
@@ -92,6 +92,6 @@ pre-commit>=4.7.0,<5.0.0       # Pre-commit hooks
 tenacity>=9.2.1,<10.0.0                 # Retry logic with exponential backoff
 
 # ─── Utilities ─────────────────────────────────────────────────
-tqdm>=4.70.1,<5.0.0
+tqdm>=4.70.2,<5.0.0
 python-dotenv>=1.2.4,<2.0.0
 requests>=2.28.0,<3.0.0
