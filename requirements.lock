@@ -192,8 +192,6 @@ idna==3.20
     #   yarl
 imbalanced-learn==0.14.2
     # via -r requirements.txt
-importlib-metadata==10.2.0
-    # via mlflow-skinny
 iniconfig==2.3.1
     # via pytest
 isort==9.0.2
@@ -221,8 +219,6 @@ jsonschema-specifications==2025.9.1
     # via jsonschema
 kiwisolver==1.5.1
     # via matplotlib
-lazy-importer==0.1.0
-    # via importlib-metadata
 lightgbm==4.7.0
     # via -r requirements.txt
 limits==5.8.0
@@ -246,11 +242,11 @@ matplotlib==3.11.2
     #   -r requirements.txt
     #   mlflow
     #   seaborn
-mlflow==3.18.0
+mlflow==3.19.0
     # via -r requirements.txt
-mlflow-skinny==3.18.0
+mlflow-skinny==3.19.0
     # via mlflow
-mlflow-tracing==3.18.0
+mlflow-tracing==3.19.0
     # via mlflow
 msgpack==1.2.4
     # via locust
@@ -671,8 +667,6 @@ xgboost==1.7.6
     # via -r requirements.txt
 yarl==1.25.1
     # via aiohttp
-zipp==4.1.2
-    # via importlib-metadata
 zope-event==6.2
     # via gevent
 zope-interface==8.7
