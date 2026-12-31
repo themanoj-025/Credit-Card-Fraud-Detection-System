@@ -397,6 +397,7 @@ pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
+    #   pytest-xdist
 pre-commit==4.7.0
     # via -r requirements.txt
 prettytable==3.19.0
@@ -462,7 +463,7 @@ pytest-asyncio==1.5.0
     # via -r requirements.txt
 pytest-cov==7.1.0
     # via -r requirements.txt
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
     # via -r requirements.txt
 python-dateutil==4.0.0
     # via
