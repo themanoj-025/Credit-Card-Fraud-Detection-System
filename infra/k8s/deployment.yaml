@@ -30,6 +30,12 @@ spec:
         - name: api
           image: ghcr.io/fraudlens/fraudlens:latest
           imagePullPolicy: Always
+          securityContext:
+            runAsNonRoot: true
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
           ports:
             - containerPort: 8000
               protocol: TCP
@@ -95,6 +101,12 @@ spec:
         - name: dashboard
           image: ghcr.io/fraudlens/fraudlens:latest
           imagePullPolicy: Always
+          securityContext:
+            runAsNonRoot: true
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
           command:
             - streamlit
             - run
