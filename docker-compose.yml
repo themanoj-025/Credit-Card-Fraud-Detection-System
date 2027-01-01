@@ -174,7 +174,7 @@ services:
       mlflow server
       --host 0.0.0.0
       --port 5000
-      --backend-store-uri postgresql://fraudlens:fraudlens_dev@postgres:5432/fraudlens
+      --backend-store-uri postgresql://fraudlens:${POSTGRES_PASSWORD:-fraudlens_dev}@postgres:5432/fraudlens
       --default-artifact-root /mlflow/mlruns
     depends_on:
       postgres:
